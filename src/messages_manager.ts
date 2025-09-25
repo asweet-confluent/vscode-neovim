@@ -124,7 +124,7 @@ export class MessagesManager implements Disposable {
 
         const lineCount = msg.split("\n").length;
         const cmdheight = (await this.main.client.getOption("cmdheight")) as number;
-        const shouldRevealOutput = this.revealOutput || lineCount > cmdheight;
+        const shouldRevealOutput = false;
 
         const { didChange, revealOutput, displayHistory } = this;
         logger.trace(inspect({ didChange, revealOutput, displayHistory, lineCount }));
